@@ -5,9 +5,10 @@ import { CatsModule } from './cats/cats.module';
 import { DemoMiddleware } from './middlewares/demo.middleware';
 import { APP_FILTER } from '@nestjs/core';
 import { HttpExceptionFilter } from './filters/http.filter';
+import { UserModule } from './user/user.module';
 
 @Module({
-  imports: [CatsModule],
+  imports: [CatsModule, UserModule],
   controllers: [AppController],
   providers: [
     AppService,

@@ -25,7 +25,7 @@ export class RpcAllExceptionFilter implements RpcExceptionFilter {
           details:
             exception instanceof RpcException
               ? exception.getError()
-              : exception?.message,
+              : (exception as any)?.message,
         }),
     );
   }
